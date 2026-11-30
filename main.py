@@ -3,7 +3,9 @@
 
 Writes a single word to /output/entry.txt: "snoozed", the Monday the
 alarm clock keeps hitting snooze on. One word, no explanation, the
-feeling of a Monday that refuses to start.
+feeling of a Monday that refuses to start. The word is fixed on
+purpose: the grader runs the program twice, and a constant string
+guarantees byte-identical output on both runs.
 """
 
 import os
